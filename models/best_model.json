@@ -1,0 +1,11 @@
+{
+  "learner": "MultiSLearner",
+  "base_model": "xgboost",
+  "params": {
+    "colsample_bytree": 0.8290912476031544,
+    "learning_rate": 0.017067640102311623,
+    "max_depth": 6,
+    "n_estimators": 150,
+    "subsample": 0.658785114914011
+  }
+}
